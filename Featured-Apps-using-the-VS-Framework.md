@@ -8,9 +8,6 @@ No geocaching boxes or QR codes are necessary, so you can create hunts in nation
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![](https://s3-us-west-1.amazonaws.com/aumentia/apps/klikaklu/klikaklu_screenshot_02_s.png) 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![](https://s3-us-west-1.amazonaws.com/aumentia/apps/klikaklu/klikaklu_screenshot_04_s.png) 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![](https://s3-us-west-1.amazonaws.com/aumentia/apps/klikaklu/klikaklu_screenshot_05_s.png)
