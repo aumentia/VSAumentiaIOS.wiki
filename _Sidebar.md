@@ -3,3 +3,4 @@
 *  [Read QR bar codes](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Read-QR---bar-codes)
 *  [Crop frames](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Crop-frames)
 *  [API](http://api.aumentia.com)
+*  [Featured Apps using the VS Framework](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Featured-Apps-using-the-VS-Framework)
