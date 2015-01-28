@@ -2,6 +2,6 @@
 *  [Add & Remove Images](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Add-&-Remove-Images)
 *  [Read QR bar codes](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Read-QR---bar-codes)
 *  [Crop frames](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Crop-frames)
-*  [API](http://api.aumentia.com)
+*  [API](http://api.aumentia.com/visualsearch/)
 *  [Featured Apps using the VS Framework](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Featured-Apps-using-the-VS-Framework)
     * [Klikaklu](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Featured-Apps---Klikaklu)
