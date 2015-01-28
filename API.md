@@ -1,1 +1,1 @@
-[API Reference](http://api.aumentia.com)
+[API Reference](http://api.aumentia.com/visualsearch/)
