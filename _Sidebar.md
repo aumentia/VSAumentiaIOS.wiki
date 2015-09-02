@@ -2,4 +2,5 @@
 *  [Add & Remove Images](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Add-&-Remove-Images)
 *  [Read QR & Bar codes](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Read-QR---bar-codes)
 *  [Crop frames](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Crop-frames)
+*  [Motion Detection (Virtual Buttons)](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Motion-Detection-(-Virtual-Buttons-))
 *  [API](http://api.aumentia.com/visualsearch/)
