@@ -3,4 +3,5 @@
 *  [Read QR & Bar codes](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Read-QR---bar-codes)
 *  [Crop frames](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Crop-frames)
 *  [Motion Detection (Virtual Buttons)](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Motion-Detection-(-Virtual-Buttons-))
+*  [Connect to SWIFT](https://github.com/aumentia/HelloVisualSearch_iOS/wiki/Connect-to-SWIFT)
 *  [API](http://api.aumentia.com/visualsearch/)
